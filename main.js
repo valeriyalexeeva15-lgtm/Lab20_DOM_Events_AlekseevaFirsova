@@ -31,3 +31,13 @@ button.addEventListener("click", () => {
       output.style.color = "red";
 }
 });
+const clearButton = document.getElementById("clearButton");
+clearButton.addEventListener("click", () => {
+
+});
+clearButton.addEventListener("click",  () => {
+input.value = "";
+Loutput.textContent = "";
+});
+output.style.color = ""
+input.focus();
